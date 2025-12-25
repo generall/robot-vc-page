@@ -3,15 +3,212 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Robot Lab VC</title>
+  <title>Robot AI Lab VC</title>
   <link rel="stylesheet" href="/src/styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fullpage.js@4.0.20/dist/fullpage.min.css">
 </head>
 <body>
-  <main>
-    <h1>Robot Lab VC</h1>
-    <p>Welcome to Robot Lab VC</p>
-  </main>
+  <!-- Navigation -->
+  <nav id="navigation" class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-sm">
+    <div class="max-w-7xl mx-auto px-6 py-4">
+      <ul class="flex justify-end space-x-8 font-pixel text-sm">
+        <li><a href="#about-us" data-anchor="about-us" class="nav-link text-gray-400 hover:text-gray-600 transition-colors relative">About Us</a></li>
+        <li><a href="#what-we-look-for" data-anchor="what-we-look-for" class="nav-link text-gray-400 hover:text-gray-600 transition-colors relative">About You</a></li>
+        <li><a href="#topics" data-anchor="topics" class="nav-link text-gray-400 hover:text-gray-600 transition-colors relative">Topics</a></li>
+        <li><a href="#what-we-propose" data-anchor="what-we-propose" class="nav-link text-gray-400 hover:text-gray-600 transition-colors relative">The Deal</a></li>
+        <li><a href="#cta" data-anchor="cta" class="nav-link text-gray-400 hover:text-gray-600 transition-colors relative">Get Started</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div id="fullpage">
+    <!-- Hero Section -->
+    <section class="section fp-auto-height-responsive" data-anchor="hero">
+      <div class="flex flex-col items-center justify-center min-h-screen bg-white">
+        <div class="text-center mb-16">
+          <h1 class="text-4xl md:text-6xl lg:text-7xl mb-6 text-gray-900 font-sans font-bold">
+            Robot AI Lab VC
+          </h1>
+          <p class="text-xl md:text-2xl lg:text-3xl text-gray-700 font-light">
+            Building the future of robotics and AI
+          </p>
+        </div>
+        
+        <!-- Image placeholders at bottom -->
+        <div class="w-full px-6 pb-12">
+          <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
+            <div class="aspect-square bg-gray-100 rounded-lg flex items-center justify-center text-gray-400 text-xs">
+              Robot 1
+            </div>
+            <div class="aspect-square bg-gray-100 rounded-lg flex items-center justify-center text-gray-400 text-xs">
+              Robot 2
+            </div>
+            <div class="aspect-square bg-gray-100 rounded-lg flex items-center justify-center text-gray-400 text-xs">
+              Robot 3
+            </div>
+            <div class="aspect-square bg-gray-100 rounded-lg flex items-center justify-center text-gray-400 text-xs">
+              Berlin Tower
+            </div>
+            <div class="aspect-square bg-gray-100 rounded-lg flex items-center justify-center text-gray-400 text-xs">
+              Robot 4
+            </div>
+            <div class="aspect-square bg-gray-100 rounded-lg flex items-center justify-center text-gray-400 text-xs">
+              Robot 5
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="section" data-anchor="about-us">
+      <div class="section-content">
+        <h2 class="section-title">About Us</h2>
+        <div class="space-y-12">
+          <div>
+            <h3 class="section-subtitle">Who We Are?</h3>
+            <p class="text-lg text-gray-700">Mo & Andrey, serial entrepreneurs</p>
+          </div>
+          <div>
+            <h3 class="section-subtitle">Investors Community</h3>
+            <p class="text-lg text-gray-700 mb-4">People behind investments in such things as...</p>
+            <div class="grid md:grid-cols-3 gap-4">
+              <div class="bg-gray-50 p-4 rounded-lg text-center text-sm text-gray-500">
+                Investor 1
+              </div>
+              <div class="bg-gray-50 p-4 rounded-lg text-center text-sm text-gray-500">
+                Investor 2
+              </div>
+              <div class="bg-gray-50 p-4 rounded-lg text-center text-sm text-gray-500">
+                Investor 3
+              </div>
+            </div>
+          </div>
+          <div>
+            <h3 class="section-subtitle">Partners</h3>
+            <p class="text-lg text-gray-700 mb-4">Companies we collaborate with</p>
+            <div class="grid md:grid-cols-3 gap-4">
+              <div class="bg-gray-50 p-4 rounded-lg text-center text-sm text-gray-500">
+                Partner 1
+              </div>
+              <div class="bg-gray-50 p-4 rounded-lg text-center text-sm text-gray-500">
+                Partner 2
+              </div>
+              <div class="bg-gray-50 p-4 rounded-lg text-center text-sm text-gray-500">
+                Partner 3
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What We Look For Section -->
+    <section class="section" data-anchor="what-we-look-for">
+      <div class="section-content">
+        <h2 class="section-title">What Kind of Startups Are We Looking For?</h2>
+        <div class="space-y-6 text-lg text-gray-700">
+          <div class="bg-gray-50 p-6 rounded-lg">
+            <p class="font-medium mb-2">Very Early Stage</p>
+            <p>Basically a team of 2-3 people with an idea or an early prototype.</p>
+          </div>
+          <div class="bg-gray-50 p-6 rounded-lg">
+            <p class="font-medium mb-2">Berlin Location</p>
+            <p>Ideally the team is located in Berlin.</p>
+          </div>
+          <div class="bg-gray-50 p-6 rounded-lg">
+            <p class="font-medium mb-2">Execution & Potential</p>
+            <p>We estimate team's ability to execute and the idea's potential to be successful.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Topics Section -->
+    <section class="section" data-anchor="topics">
+      <div class="section-content">
+        <h2 class="section-title">What Topics We Are Mostly Interested In?</h2>
+        <p class="text-center text-lg text-gray-600 mb-8">Anything in the area of:</p>
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="bg-gray-50 p-6 rounded-lg text-center">
+            <h3 class="text-xl font-medium mb-2">Computer Vision Applications</h3>
+          </div>
+          <div class="bg-gray-50 p-6 rounded-lg text-center">
+            <h3 class="text-xl font-medium mb-2">Application of LLMs in Robotics</h3>
+          </div>
+          <div class="bg-gray-50 p-6 rounded-lg text-center">
+            <h3 class="text-xl font-medium mb-2">Indoor Navigation and Mapping</h3>
+          </div>
+          <div class="bg-gray-50 p-6 rounded-lg text-center">
+            <h3 class="text-xl font-medium mb-2">Collaborative Intelligence</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Deal Section -->
+    <section class="section" data-anchor="what-we-propose">
+      <div class="max-w-6xl mx-auto px-6 py-12">
+        <!-- <h2 class="section-title mb-8">The Deal</h2> -->
+        <div class="grid md:grid-cols-3 gap-6 items-center">
+          <!-- Left: What You Receive -->
+          <div>
+            <h3 class="text-xl font-sans font-bold mb-4 text-center">What You Receive</h3>
+            <div class="grid grid-cols-1 gap-3">
+              <div class="bg-gray-50 p-4 rounded-lg">
+                <h4 class="font-semibold mb-1 text-sm">Investment</h4>
+                <p class="text-gray-700 text-sm">50-100k EUR</p>
+              </div>
+              <div class="bg-gray-50 p-4 rounded-lg">
+                <h4 class="font-semibold mb-1 text-sm">Legal & Grants</h4>
+                <p class="text-gray-700 text-sm">Entity setup & grant applications</p>
+              </div>
+              <div class="bg-gray-50 p-4 rounded-lg">
+                <h4 class="font-semibold mb-1 text-sm">Co-working Space</h4>
+                <p class="text-gray-700 text-sm">Berlin space with robots & 3D printers</p>
+              </div>
+              <div class="bg-gray-50 p-4 rounded-lg">
+                <h4 class="font-semibold mb-1 text-sm">Ongoing Support</h4>
+                <p class="text-gray-700 text-sm">Until next funding round</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Center: Trade Offer Image -->
+          <div class="flex items-center justify-center">
+            <div class="aspect-square w-full max-w-xs rounded-lg flex items-center justify-center">
+              <img src="assets/images/trade-offer.png" alt="Trade Offer illustration" class="object-contain h-40 w-40 md:h-64 md:w-64" loading="lazy">
+            </div>
+          </div>
+
+          <!-- Right: What We Receive -->
+          <div class="flex flex-col items-center justify-center">
+            <h3 class="text-xl font-sans font-bold mb-4">What We Receive</h3>
+            <div class="bg-gray-50 p-8 rounded-lg text-center w-full">
+              <p class="text-3xl md:text-4xl font-sans font-bold text-gray-900 mb-2">10%</p>
+              <p class="text-lg text-gray-700">of the company's equity</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section" data-anchor="cta">
+      <div class="section-content">
+        <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          <button class="bg-gray-900 text-white font-sans text-lg py-8 px-6 rounded-lg hover:bg-gray-800 transition-colors transform hover:scale-105">
+            I Want to Pitch My Idea
+          </button>
+          <button class="bg-gray-100 text-gray-900 font-sans text-lg py-8 px-6 rounded-lg border-2 border-gray-900 hover:bg-gray-200 transition-colors transform hover:scale-105">
+            I Want to Invest in a Startup
+          </button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/fullpage.js@4.0.20/dist/fullpage.min.js"></script>
   <script type="module" src="/src/main.js"></script>
 </body>
 </html>
-
