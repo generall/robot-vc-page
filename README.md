@@ -19,7 +19,7 @@ npm run dev
 
 ## Build
 
-Build the project into static minimized files in the `public` folder:
+Build the project into static minimized files in the `dist` folder:
 ```bash
 npm run build
 ```
@@ -28,6 +28,6 @@ npm run build
 
 The project is configured for Netlify deployment. The `netlify.toml` file specifies:
 - Build command: `npm run build`
-- Publish directory: `public`
+- Publish directory: `dist`
 
 Simply connect your repository to Netlify and it will automatically build and deploy.
