@@ -25,23 +25,17 @@
     <!-- Hero Section -->
     <section class="section fp-auto-height-responsive" data-anchor="hero">
       <div class="flex flex-col items-center justify-center min-h-screen bg-white px-6">
-        <div class="relative w-full max-w-7xl mx-auto">
+        <div class="relative w-full max-w-7xl mx-auto flex flex-col md:block">
           <!-- Background Images -->
           <img 
             src="assets/images/robot-arm.png" 
             alt="Robot Arm" 
-            class="absolute left-0 top-1/2 -translate-y-1/2 w-48 h-48 md:w-80 md:h-80 lg:w-96 lg:h-96 object-contain opacity-20 md:opacity-30 pointer-events-none"
-            loading="eager"
-          >
-          <img 
-            src="assets/images/robot-dog.png" 
-            alt="Robot Dog" 
-            class="absolute right-0 top-1/2 -translate-y-1/2 w-32 h-32 md:w-56 md:h-56 lg:w-72 lg:h-72 object-contain opacity-20 md:opacity-30 pointer-events-none"
+            class="relative md:absolute order-1 md:order-none left-0 md:top-1/2 md:-translate-y-1/2 w-48 h-48 md:w-80 md:h-80 lg:w-96 lg:h-96 object-contain opacity-20 md:opacity-30 pointer-events-none mx-auto md:mx-0"
             loading="eager"
           >
           
           <!-- Center Text -->
-          <div class="relative text-center z-10">
+          <div class="relative text-center z-10 order-2 md:order-none">
             <h1 class="text-4xl md:text-4xl lg:text-6xl mb-6 text-gray-900 font-sans font-bold leading-tight">
               Robot AI Lab VC
             </h1>
@@ -49,6 +43,13 @@
               Investing in early stage robotics and AI startups
             </p>
           </div>
+          
+          <img 
+            src="assets/images/robot-dog.png" 
+            alt="Robot Dog" 
+            class="relative md:absolute order-3 md:order-none right-0 md:top-1/2 md:-translate-y-1/2 w-32 h-32 md:w-56 md:h-56 lg:w-72 lg:h-72 object-contain opacity-20 md:opacity-30 pointer-events-none mx-auto md:mx-0"
+            loading="eager"
+          >
         </div>
       </div>
     </section>
